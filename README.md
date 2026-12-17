@@ -32,3 +32,7 @@ Output: `bin\Release\net8.0-windows\win-x64\publish\DisplayMage.exe`
 - If Windows' own Background setting is on *Slideshow* or *Windows Spotlight*, it will fight DisplayMage. Set it to **Picture** once.
 - Supported: jpg, jpeg, jfif, png, bmp, gif, tif, tiff, webp. Hidden/system files are skipped.
 - Settings live in `%APPDATA%\DisplayMage\settings.json`.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
